@@ -1,0 +1,15 @@
+# LeakSanitizer suppressions for NovaOS
+# These are all from GTK3/libdecor/Pango/fontconfig — third-party Wayland decoration libs.
+# None of these are bugs in NovaOS code.
+
+leak:libgtk-3
+leak:libgdk-3
+leak:libdecor
+leak:libpango
+leak:libpangoft2
+leak:libfontconfig
+leak:libffi
+leak:FcValueSave
+leak:FcPatternObjectAddWithBinding
+leak:pango_fc_font_map_load_fontset
+leak:pango_context_get_metrics
